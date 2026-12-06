@@ -43,7 +43,7 @@ export function useGoogleReviewStats(): GoogleReviewStats {
   return stats;
 }
 
-/** "88+" — display label for the current (live or fallback) review count. */
+/** Rounded-up display label for the current (live or fallback) review count. */
 export function reviewCountLabelFor(total: number): string {
   return `${total}+`;
 }

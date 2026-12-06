@@ -39,8 +39,8 @@ export const sitePublic = {
   "address": "Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
   "parentCompany": "Multicore Dynamics Resources",
   "hours": "Mon–Sun · 9:00 AM – 10:00 PM (Everyday Open)",
-  "reviewCount": 88,
-  "reviewRating": 5,
+  "reviewCount": 93,
+  "reviewRating": 4.9,
   "areas": [
     "Kuala Lumpur",
     "Cheras",
@@ -124,8 +124,8 @@ export const sitePublic = {
       "value": "12+"
     },
     {
-      "label": "5-Star Verified Reviews",
-      "value": "88+"
+      "label": "Google Reviews",
+      "value": "93"
     },
     {
       "label": "Emergency Response Time",

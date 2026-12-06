@@ -118,9 +118,9 @@ export function InstallationSpotlight({ locale = "en" }: { locale?: Locale }) {
       <div className="mx-auto max-w-7xl">
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
-            <p className="mb-2 text-xs font-black uppercase tracking-widest text-sky-600">{t.eyebrow}</p>
+            <p className="mb-2 text-xs font-black uppercase tracking-widest text-sky-700">{t.eyebrow}</p>
             <h2 className="text-2xl font-black leading-tight text-slate-900 sm:text-3xl lg:text-4xl">
-              {t.title1} <span className="text-sky-600">{t.title2}</span>
+              {t.title1} <span className="text-sky-700">{t.title2}</span>
             </h2>
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-slate-600 sm:text-base">{t.desc}</p>
 
@@ -134,7 +134,7 @@ export function InstallationSpotlight({ locale = "en" }: { locale?: Locale }) {
                 <div key={`${row.type}-${row.hp}`} className="grid grid-cols-[1.4fr_1fr_auto] gap-3 border-b border-slate-50 px-4 py-2.5 text-sm last:border-0 hover:bg-slate-50/50 transition-colors">
                   <span className="font-semibold text-slate-900">{row.type}</span>
                   <span className="text-slate-600">{row.hp}</span>
-                  <span className="text-right font-black text-sky-600">{row.price}</span>
+                  <span className="text-right font-black text-sky-700">{row.price}</span>
                 </div>
               ))}
             </div>
@@ -148,7 +148,7 @@ export function InstallationSpotlight({ locale = "en" }: { locale?: Locale }) {
             </div>
             {/* Quick estimator link */}
             <div className="mt-3">
-              <NextLink href="/aircond-installation-cost-calculator" className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-600 hover:text-sky-800 underline">
+              <NextLink href="/aircond-installation-cost-calculator" className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 hover:text-sky-800 underline">
                 🔧 Calculate exact total with pipe run →
               </NextLink>
             </div>
@@ -186,7 +186,7 @@ export function InstallationSpotlight({ locale = "en" }: { locale?: Locale }) {
                 { href: "/commercial-aircond-installation", label: locale === "ms" ? "Komersial" : locale === "zh" ? "商业" : "Commercial" },
                 { href: "/btu-calculator", label: "BTU" },
               ].map((link) => (
-                <NextLink key={link.href} href={link.href} className="rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-[11px] font-black uppercase tracking-wide text-slate-700 transition-colors hover:border-sky-300 hover:text-sky-600">{link.label}</NextLink>
+                <NextLink key={link.href} href={link.href} className="rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-[11px] font-black uppercase tracking-wide text-slate-700 transition-colors hover:border-sky-300 hover:text-sky-700">{link.label}</NextLink>
               ))}
             </div>
           </div>

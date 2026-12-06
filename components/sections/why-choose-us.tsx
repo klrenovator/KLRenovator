@@ -73,7 +73,7 @@ export const WhyChooseUs = ({ locale }: { locale?: Lang } = {}) => {
               <div className="inline-flex items-center gap-2 bg-white border border-slate-200 rounded-full px-4 py-2 shadow-sm">
                 <GoogleGIcon className="h-4 w-4 shrink-0" />
                 <span className="text-amber-400 text-sm">★★★★★</span>
-                <span className="text-xs font-black text-slate-700">5 / 5</span>
+                <span className="text-xs font-black text-slate-700">4.9 / 5</span>
                 <span className="flex items-center gap-0 text-xs font-black">
                   <span style={{ color: "#4285F4" }}>G</span>
                   <span style={{ color: "#EA4335" }}>o</span>
