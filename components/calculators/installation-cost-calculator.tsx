@@ -18,7 +18,7 @@ import {
   type HpSize,
   type UnitType,
 } from "@/lib/aircond-math";
-import { CalcCard, CalcLabel, CalcNote, CalculateButton, NumberField, PillGroup, ResultStat, SelectField } from "./ui";
+import { CalcCard, CalcLabel, CalcNote, CalculateButton, NumberField, PillGroup, ResultStat, SelectField, UnitCountField } from "./ui";
 
 type Lang = "en" | "ms" | "zh";
 
@@ -343,7 +343,7 @@ export function InstallationCostCalculator({ lang = "en" }: { lang?: Lang }) {
       <div className="space-y-6">
         {/* Units + type + HP */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-          <NumberField label={s.unitsLabel} value={units} onChange={(v) => { setUnits(Math.max(1, Math.min(30, Math.round(v)))); setShowResult(false); }} min={1} max={30} hint={s.unitsHint} />
+          <UnitCountField label={s.unitsLabel} value={units} onChange={(v) => { setUnits(v); setShowResult(false); }} hint={s.unitsHint} />
           <SelectField label={s.typeLabel} value={unitType} onChange={(v) => { setUnitType(v as UnitType); setShowResult(false); }} options={UNIT_TYPE_OPTIONS[lang].map((o) => ({ value: o.value, label: o.label }))} />
         </div>
         <PillGroup label={s.hpLabel} value={hp} onChange={(v) => { setHp(v); setShowResult(false); }} options={HP_OPTIONS} />

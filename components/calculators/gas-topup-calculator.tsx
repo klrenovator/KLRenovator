@@ -16,7 +16,7 @@ import {
   type GasType,
   type HpSize,
 } from "@/lib/aircond-math";
-import { CalcCard, CalcLabel, CalcNote, CalculateButton, PillGroup, ResultStat, SelectField } from "./ui";
+import { CalcCard, CalcLabel, CalcNote, CalculateButton, PillGroup, ResultStat, SelectField, UnitCountField } from "./ui";
 
 type Lang = "en" | "ms" | "zh";
 
@@ -205,7 +205,7 @@ export function GasTopupCalculator({ lang = "en" }: { lang?: Lang }) {
           <PillGroup label={s.conditionLabel} value={condition} onChange={(v) => { setCondition(v); setShowResult(false); }} options={CONDITION_OPTIONS[lang]} color="amber" />
         </div>
 
-        <NumberFieldUnits label={s.unitsLabel} value={units} onChange={(v) => { setUnits(Math.max(1, Math.min(30, Math.round(v)))); setShowResult(false); }} />
+        <UnitCountField label={s.unitsLabel} value={units} onChange={(v) => { setUnits(v); setShowResult(false); }} />
 
         <CalculateButton onClick={handleCalculate}>{s.calculate}</CalculateButton>
 
@@ -244,23 +244,5 @@ export function GasTopupCalculator({ lang = "en" }: { lang?: Lang }) {
 
       <CalcNote>{s.note}</CalcNote>
     </CalcCard>
-  );
-}
-
-function NumberFieldUnits({ label, value, onChange }: { label: string; value: number; onChange: (v: number) => void }) {
-  return (
-    <div>
-      <label className="block text-xs font-bold text-slate-600 mb-2">{label}</label>
-      <input
-        type="number"
-        inputMode="numeric"
-        value={value}
-        onChange={(e) => onChange(Number(e.target.value))}
-        min={1}
-        max={30}
-        aria-label={label}
-        className="w-full max-w-xs px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-sky-500 focus:outline-none transition-colors text-base font-bold text-slate-900"
-      />
-    </div>
   );
 }

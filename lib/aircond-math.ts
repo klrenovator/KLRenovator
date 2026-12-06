@@ -363,7 +363,7 @@ export interface InstallationEstimateResult {
  * estimate constant — see DRAIN_PIPE_RATE / waterPumpRange).
  */
 export function calculateInstallationEstimate(input: InstallationEstimateInput): InstallationEstimateResult {
-  const u = Math.max(1, Math.min(30, input.units));
+  const u = Math.max(1, Math.min(10_000, Math.floor(input.units)));
   const labourPerUnit = installationLabour(input.hp, input.unitType);
   const labourTotal = labourPerUnit * u;
 

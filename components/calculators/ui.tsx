@@ -6,7 +6,7 @@
 "use client";
 
 import { FiChevronDown } from "react-icons/fi";
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 
 /** Uppercase section label with optional icon — used above input groups. */
 export function CalcLabel({ icon, children }: { icon?: ReactNode; children: ReactNode }) {
@@ -72,6 +72,66 @@ export function NumberField({
         )}
       </div>
       {hint && <p className="mt-1.5 text-xs text-slate-600">{hint}</p>}
+    </div>
+  );
+}
+
+/** Quantity input for multi-unit estimates (supports 1–10,000 without clamping while typing). */
+export function UnitCountField({
+  label,
+  value,
+  onChange,
+  hint,
+}: {
+  label: string;
+  value: number;
+  onChange: (value: number) => void;
+  hint?: string;
+}) {
+  const [draft, setDraft] = useState(String(value));
+
+  useEffect(() => {
+    setDraft(String(value));
+  }, [value]);
+
+  const commit = (raw: string) => {
+    const parsed = Number(raw);
+    if (raw && Number.isFinite(parsed)) {
+      onChange(Math.max(1, Math.min(10_000, Math.floor(parsed))));
+    }
+  };
+
+  return (
+    <div>
+      <label className="block text-xs font-bold text-slate-600 mb-2">{label}</label>
+      <input
+        type="text"
+        inputMode="numeric"
+        pattern="[0-9]*"
+        maxLength={5}
+        value={draft}
+        onFocus={(event) => event.currentTarget.select()}
+        onChange={(event) => {
+          const raw = event.target.value;
+          if (!/^\d*$/.test(raw)) return;
+          setDraft(raw);
+          commit(raw);
+        }}
+        onBlur={() => {
+          const parsed = Number(draft);
+          const normalized = Number.isFinite(parsed)
+            ? String(Math.max(1, Math.min(10_000, Math.floor(parsed))))
+            : "1";
+          setDraft(normalized);
+          onChange(Number(normalized));
+        }}
+        aria-label={label}
+        aria-describedby={`${label.replace(/\W+/g, "-")}-hint`}
+        className={inputCls}
+      />
+      <p id={`${label.replace(/\W+/g, "-")}-hint`} className="mt-1.5 text-xs text-slate-600">
+        Enter a whole quantity from 1 to 10,000.{hint ? ` ${hint}` : ""}
+      </p>
     </div>
   );
 }
