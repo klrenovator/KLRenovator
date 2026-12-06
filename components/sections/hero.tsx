@@ -233,7 +233,7 @@ export const Hero = ({ locale }: { locale?: Lang } = {}) => {
               href={waLink(rfqMsg)}
               target="_blank"
               rel="nofollow noopener noreferrer"
-              className="flex-1 inline-flex items-center justify-center gap-2.5 bg-[#22c55e] hover:bg-[#16a34a] text-white font-black uppercase text-sm tracking-widest h-14 px-6 shadow-lg shadow-green-900/40 transition-all duration-200 active:scale-[0.97]"
+              className="flex-1 inline-flex items-center justify-center gap-2.5 bg-[#15803d] hover:bg-[#166534] text-white font-black uppercase text-sm tracking-widest h-14 px-6 shadow-lg shadow-green-900/40 transition-all duration-200 active:scale-[0.97]"
             >
               <span aria-hidden="true">💬</span>
               {t("hero_whatsapp")}

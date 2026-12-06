@@ -8,12 +8,12 @@ import { BreadcrumbSchema } from "@/components/breadcrumb-schema";
 export const metadata: Metadata = {
   title: clampMetaTitle("Aircond Service Near Me — KL & Selangor | KL Renovator"),
   description:
-    padMetaDescription("Aircond service near you in KL & Selangor. Trained HVAC technicians, same-day slots, transparent pricing, all 20 brands. Chemical wash from RM 120. WhatsApp us."),
+    padMetaDescription("Aircond service near you in KL & Selangor. Get upfront pricing, service for major brands and a WhatsApp reply within 30 minutes. Chemical wash from RM 120."),
   alternates: buildTrilingualHreflang("/near-me"),
   openGraph: {
     title: clampMetaTitle("Aircond Service Near Me — KL & Selangor | KL Renovator"),
     description:
-      "Local aircond servicing across KL & Selangor. Same-day slots, chemical wash from RM 120, all brands. WhatsApp +60182983573.",
+      "Aircond service across KL & Selangor with upfront pricing, major-brand support and a WhatsApp reply within 30 minutes. Chemical wash from RM 120.",
     url: "https://www.klrenovator.com/near-me",
     type: "website",
     locale: "en_MY",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: clampMetaTitle("Aircond Service Near Me — KL & Selangor | KL Renovator"),
     description:
-      "Local aircond servicing across KL & Selangor. Same-day slots, chemical wash from RM 120, all brands.",
+      "Aircond service across KL & Selangor. Check appointment availability, get upfront pricing and a WhatsApp reply within 30 minutes.",
     images: ["https://www.klrenovator.com/hero/york-aircond-chemical-overhaul-subang-jaya-26.webp"],
   },
 };

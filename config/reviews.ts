@@ -31,11 +31,10 @@ export const googlePlace = {
   name: "KL Renovator",
   mapsUrl: "https://maps.app.goo.gl/dG5WWYBCotRQzvRJA",
   reviewsUrl: "https://maps.app.goo.gl/dG5WWYBCotRQzvRJA",
-  // True Google Business Profile figures (verified 2026-08-21 — see issue #68).
-  // `averageRating` is a number; use `reviewRatingLabel` for the "5.0" string.
-  averageRating: 5.0,
-  totalReviews: 88,
-  lastUpdated: "2026-08-21",
+  // Rating and review count transcribed from the owner's Google Business Profile screenshot (2026-12-06).
+  averageRating: 4.9,
+  totalReviews: 93,
+  lastUpdated: "2026-12-06",
 };
 
 /**
@@ -45,9 +44,9 @@ export const googlePlace = {
  * Profile (the /api/google-reviews endpoint overrides these at runtime
  * when GOOGLE_PLACES_API_KEY + GOOGLE_PLACE_ID are configured).
  */
-export const reviewCount = googlePlace.totalReviews;            // 88
-export const reviewCountLabel = `${googlePlace.totalReviews}+`; // "88+"
-export const reviewRatingLabel = googlePlace.averageRating.toFixed(1); // "5.0"
+export const reviewCount = googlePlace.totalReviews; // 93
+export const reviewCountLabel = `${googlePlace.totalReviews}`; // "93" (exact count from owner screenshot)
+export const reviewRatingLabel = googlePlace.averageRating.toFixed(1); // "4.9"
 
 /**
 Real Google reviews — copied from the KL Renovator Google Business listing.

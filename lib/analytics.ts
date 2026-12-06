@@ -10,17 +10,14 @@
 // These helpers are safe to call from anywhere: they no-op during SSR and
 // when the gtag script has been blocked.
 //
-// Canonical conversion event names (GA4 custom conversion events):
-//   • click_whatsapp  — WhatsApp CTA click (primary conversion)
-//   • click_phone     — tel: link click
-//   • submit_booking  — booking form submitted on /book
-//   • generate_lead   — GA4's built-in lead conversion event, fired on the
-//                       highest-intent actions (booking + quote submits) so
-//                       Google Ads / GA4 lead funnels work out of the box.
+// Canonical GA4 event names:
+//   • click_whatsapp — WhatsApp CTA click (contact intent, not a confirmed lead)
+//   • click_phone    — tel: link click (contact intent, not a completed call)
+//   • generate_lead  — successful booking or quote/contact form submission
 //
-// Legacy names (whatsapp_click, call_click, booking_submit, quote_submit)
-// are still emitted alongside so existing GA4 explorations, audiences and
-// Google Ads import rules keep receiving data while dashboards migrate.
+// Each real interaction emits ONE event per action. Legacy aliases were
+// previously fired in parallel and inflated event counts when combined; they
+// have been retired in new code. Existing historical GA4 data is unchanged.
 // ─────────────────────────────────────────────────────────────────────────
 
 type GtagParams = Record<string, string | number | boolean | undefined>;
@@ -48,39 +45,27 @@ export function trackEvent(name: string, params: GtagParams = {}) {
 
 /** WhatsApp CTA click — the site's primary conversion. */
 export function trackWhatsAppClick(context: string, extra: GtagParams = {}) {
-  const params: GtagParams = { event_category: "lead", context, ...extra };
-  trackEvent("click_whatsapp", params);
-  // Legacy name — kept for continuity with existing GA4 reports.
-  trackEvent("whatsapp_click", params);
+  trackEvent("click_whatsapp", { event_category: "lead_intent", context, ...extra });
 }
 
 /** Phone / tel: link click. */
 export function trackCallClick(context: string, extra: GtagParams = {}) {
-  const params: GtagParams = { event_category: "lead", context, ...extra };
-  trackEvent("click_phone", params);
-  // Legacy name — kept for continuity with existing GA4 reports.
-  trackEvent("call_click", params);
+  trackEvent("click_phone", { event_category: "lead_intent", context, ...extra });
 }
 
-/** Booking form successfully submitted (/book). */
+/** Booking form successfully submitted (/book) — one qualified lead event. */
 export function trackBookingSubmit(params: GtagParams = {}) {
-  const all: GtagParams = { event_category: "lead", ...params };
-  trackEvent("submit_booking", all);
-  // Legacy name — kept for continuity with existing GA4 reports.
-  trackEvent("booking_submit", all);
-  // GA4's built-in lead conversion event — makes the booking show up in
-  // standard lead funnels / Google Ads conversion imports without any
-  // extra configuration.
-  trackEvent("generate_lead", { ...all, lead_type: "booking" });
+  trackEvent("generate_lead", { event_category: "lead", lead_type: "booking", ...params });
 }
 
-/** Quote/contact form successfully submitted. */
+/** Quote/contact form successfully submitted — one qualified lead event. */
 export function trackQuoteSubmit(context: string, extra: GtagParams = {}) {
-  const params: GtagParams = { event_category: "lead", context, ...extra };
-  trackEvent("submit_quote", params);
-  // Legacy name — kept for continuity with existing GA4 reports.
-  trackEvent("quote_submit", params);
-  trackEvent("generate_lead", { ...params, lead_type: "quote" });
+  trackEvent("generate_lead", {
+    event_category: "lead",
+    lead_type: "quote",
+    context,
+    ...extra,
+  });
 }
 
 /** Interactive tool completed (BTU calculator, price calculator, diagnostic). */
