@@ -17,7 +17,7 @@ import { BlogPostClient } from "@/app/(en)/blog/[slug]/blog-post-client";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return allPosts.map((p) => ({ slug: p.slug }));
+  return allPosts.filter((p) => p.contentZH).map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({

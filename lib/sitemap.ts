@@ -68,6 +68,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // review" conversion pages. Listing noindex URLs in the sitemap is a
     // signal contradiction, so they are excluded here by design.
     { url: `${BASE}/near-me`, lastModified: now, changeFrequency: "monthly", priority: 0.80, alternates: buildTrilingual({ en: "/near-me", ms: "/ms/near-me", zh: "/zh/near-me" }) },
+    { url: `${BASE}/aircond-bulk-servicing`, lastModified: now, changeFrequency: "monthly", priority: 0.92, alternates: buildTrilingual({ en: "/aircond-bulk-servicing", ms: "/ms/aircond-bulk-servicing", zh: "/zh/aircond-bulk-servicing" }) },
+    { url: `${BASE}/ms/aircond-bulk-servicing`, lastModified: now, changeFrequency: "monthly", priority: 0.86, alternates: buildTrilingual({ en: "/aircond-bulk-servicing", ms: "/ms/aircond-bulk-servicing", zh: "/zh/aircond-bulk-servicing" }) },
+    { url: `${BASE}/zh/aircond-bulk-servicing`, lastModified: now, changeFrequency: "monthly", priority: 0.86, alternates: buildTrilingual({ en: "/aircond-bulk-servicing", ms: "/ms/aircond-bulk-servicing", zh: "/zh/aircond-bulk-servicing" }) },
+    { url: `${BASE}/aircond-service-putrajaya`, lastModified: now, changeFrequency: "monthly", priority: 0.90, alternates: buildTrilingual({ en: "/aircond-service-putrajaya", ms: "/ms/servis-aircond-putrajaya", zh: "/zh/aircond-service-putrajaya" }) },
+    { url: `${BASE}/ms/servis-aircond-putrajaya`, lastModified: now, changeFrequency: "monthly", priority: 0.85, alternates: buildTrilingual({ en: "/aircond-service-putrajaya", ms: "/ms/servis-aircond-putrajaya", zh: "/zh/aircond-service-putrajaya" }) },
+    { url: `${BASE}/zh/aircond-service-putrajaya`, lastModified: now, changeFrequency: "monthly", priority: 0.85, alternates: buildTrilingual({ en: "/aircond-service-putrajaya", ms: "/ms/servis-aircond-putrajaya", zh: "/zh/aircond-service-putrajaya" }) },
+    { url: `${BASE}/aircond-service-putrajaya/precincts`, lastModified: now, changeFrequency: "monthly", priority: 0.76, alternates: buildTrilingual({ en: "/aircond-service-putrajaya/precincts", ms: "/ms/servis-aircond-putrajaya/precincts", zh: "/zh/aircond-service-putrajaya/precincts" }) },
+    { url: `${BASE}/ms/servis-aircond-putrajaya/precincts`, lastModified: now, changeFrequency: "monthly", priority: 0.72, alternates: buildTrilingual({ en: "/aircond-service-putrajaya/precincts", ms: "/ms/servis-aircond-putrajaya/precincts", zh: "/zh/aircond-service-putrajaya/precincts" }) },
+    { url: `${BASE}/zh/aircond-service-putrajaya/precincts`, lastModified: now, changeFrequency: "monthly", priority: 0.72, alternates: buildTrilingual({ en: "/aircond-service-putrajaya/precincts", ms: "/ms/servis-aircond-putrajaya/precincts", zh: "/zh/aircond-service-putrajaya/precincts" }) },
     { url: `${BASE}/ms/near-me`, lastModified: now, changeFrequency: "monthly", priority: 0.75, alternates: buildTrilingual({ en: "/near-me", ms: "/ms/near-me", zh: "/zh/near-me" }) },
     { url: `${BASE}/zh/near-me`, lastModified: now, changeFrequency: "monthly", priority: 0.75, alternates: buildTrilingual({ en: "/near-me", ms: "/ms/near-me", zh: "/zh/near-me" }) },
     { url: `${BASE}/book`, lastModified: now, changeFrequency: "monthly", priority: 0.82, alternates: buildTrilingual({ en: "/book", ms: "/ms/book", zh: "/zh/book" }) },
@@ -460,11 +469,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.72,
-    alternates: buildTrilingual({
-      en: `/blog/${p.slug}`,
-      ms: `/ms/blog/${p.slug}`,
-      zh: `/zh/blog/${p.slug}`,
-    }),
+    alternates: p.contentMS && p.contentZH
+      ? buildTrilingual({ en: `/blog/${p.slug}`, ms: `/ms/blog/${p.slug}`, zh: `/zh/blog/${p.slug}` })
+      : buildCanonicalOnly(`/blog/${p.slug}`),
   }));
   const msBlogPages: MetadataRoute.Sitemap = allPosts
     .filter((p) => p.contentMS)

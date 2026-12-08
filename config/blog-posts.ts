@@ -18,6 +18,7 @@ import { newBlogBatch13 } from "./new-blog-batch13";
 import { newBlogBatch14 } from "./new-blog-batch14";
 import { newBlogBatch15 } from "./new-blog-batch15";
 import { reviewCountLabel, reviewCount, reviewRatingLabel } from "./reviews";
+import { projectBlogPosts } from "./project-blog-posts";
 
 export type BlogFaq = {
   q: string;
@@ -9715,6 +9716,7 @@ export const allPosts: BlogPost[] = [
   ...newBlogBatch13,
   ...newBlogBatch14,
   ...newBlogBatch15,
+  ...projectBlogPosts,
 
 ];
 

@@ -103,7 +103,7 @@ const STRINGS: Record<Lang, Strings> = {
     title: "Aircond Installation Cost Calculator",
     subtitle: "Labour + materials + bundle discount. Every published price is used as-is; anything unconfirmed is clearly marked as an estimate.",
     unitsLabel: "Number of Units",
-    unitsHint: "Multi-unit jobs get bundle discounts (5+ units: 5%, 10+: 10%)",
+    unitsHint: "5–19 units may qualify for bundle savings; 20+ requires a separate bulk quote.",
     typeLabel: "Aircond Type",
     hpLabel: "Horsepower (HP)",
     runTitle: "Pipe & Wire Run Lengths (per unit)",
@@ -132,7 +132,7 @@ const STRINGS: Record<Lang, Strings> = {
     material: "Material Cost",
     materialSub: "pipe, wire, add-ons",
     discount: "Bundle Discount",
-    discountSub: "Add 5+ units",
+    discountSub: "5+ units qualify; 20+ needs a separate bulk quote",
     discountNone: "—",
     grandTotal: "Grand Total",
     perUnit: "per unit",
@@ -140,7 +140,7 @@ const STRINGS: Record<Lang, Strings> = {
     breakdown: "Breakdown",
     confirmedQuote: "Get Confirmed Quote",
     startOver: "Start Over",
-    note: `Standard installation includes the first ${FREE_RUN_FEET} ft of copper pipe, insulation, electrical wire and drain pipe free. Extra copper is RM 17–27/ft by HP, electrical wire RM 9/ft, insulation RM 7/ft, and drain pipe RM ${DRAIN_PIPE_RATE}/ft. Small PVC casing (electrical wire) is RM 6/ft; large PVC casing (copper pipe + wire + insulation) is RM 12/ft. Wall hacking & concealment work (concealed piping inside the wall) is RM ${WALL_HACKING_RATE}/ft. Outdoor brackets are paid add-ons (RM 45–70), never included free. Multi-unit bundle discounts: 5+ units 5% OFF, 10+ units 10% OFF.`,
+    note: `Standard installation includes the first ${FREE_RUN_FEET} ft of copper pipe, insulation, electrical wire and drain pipe free. Extra copper is RM 17–27/ft by HP, electrical wire RM 9/ft, insulation RM 7/ft, and drain pipe RM ${DRAIN_PIPE_RATE}/ft. Small PVC casing (electrical wire) is RM 6/ft; large PVC casing (copper pipe + wire + insulation) is RM 12/ft. Wall hacking & concealment work (concealed piping inside the wall) is RM ${WALL_HACKING_RATE}/ft. Outdoor brackets are paid add-ons (RM 45–70), never included free. Multi-unit bundle discounts apply to 5–19 units: 5% OFF at 5–9 units and 10% OFF at 10–19 units; 20+ units require a separate bulk quotation.`,
     waIntro: "I used your Aircond Installation Cost Calculator and would like a confirmed quotation:",
   },
   ms: {
@@ -148,7 +148,7 @@ const STRINGS: Record<Lang, Strings> = {
     title: "Kalkulator Kos Pemasangan Aircond",
     subtitle: "Buruh + bahan + diskaun pakej. Setiap harga diterbitkan digunakan seadanya; apa-apa yang belum disahkan ditanda sebagai anggaran.",
     unitsLabel: "Bilangan Unit",
-    unitsHint: "Kerja berbilang unit dapat diskaun pakej (5+ unit: 5%, 10+: 10%)",
+    unitsHint: "5–19 unit mungkin layak untuk diskaun pakej; 20+ perlu sebut harga pukal berasingan.",
     typeLabel: "Jenis Aircond",
     hpLabel: "Kuasa Kuda (HP)",
     runTitle: "Panjang Paip & Wayar (setiap unit)",
@@ -177,7 +177,7 @@ const STRINGS: Record<Lang, Strings> = {
     material: "Kos Bahan",
     materialSub: "paip, wayar, tambahan",
     discount: "Diskaun Pakej",
-    discountSub: "Tambah 5+ unit",
+    discountSub: "5+ unit layak; 20+ perlu sebut harga pukal berasingan",
     discountNone: "—",
     grandTotal: "Jumlah Keseluruhan",
     perUnit: "setiap unit",
@@ -185,7 +185,7 @@ const STRINGS: Record<Lang, Strings> = {
     breakdown: "Pecahan",
     confirmedQuote: "Dapatkan Sebut Harga Sah",
     startOver: "Mula Semula",
-    note: `Pemasangan standard termasuk ${FREE_RUN_FEET} kaki pertama paip tembaga, penebat, wayar elektrik dan paip saliran percuma. Paip tembaga tambahan RM 17–27/kaki mengikut HP, wayar elektrik RM 9/kaki, penebat RM 7/kaki dan paip saliran RM ${DRAIN_PIPE_RATE}/kaki. Casing PVC kecil (wayar) RM 6/kaki; casing PVC besar (paip tembaga + wayar + penebat) RM 12/kaki. Kerja pecah dinding & penyembunyian paip RM ${WALL_HACKING_RATE}/kaki. Pendakap luar ialah item tambahan berbayar (RM 45–70), bukan percuma. Diskaun pakej berbilang unit: 5+ unit 5% OFF, 10+ unit 10% OFF.`,
+    note: `Pemasangan standard termasuk ${FREE_RUN_FEET} kaki pertama paip tembaga, penebat, wayar elektrik dan paip saliran percuma. Paip tembaga tambahan RM 17–27/kaki mengikut HP, wayar elektrik RM 9/kaki, penebat RM 7/kaki dan paip saliran RM ${DRAIN_PIPE_RATE}/kaki. Casing PVC kecil (wayar) RM 6/kaki; casing PVC besar (paip tembaga + wayar + penebat) RM 12/kaki. Kerja pecah dinding & penyembunyian paip RM ${WALL_HACKING_RATE}/kaki. Pendakap luar ialah item tambahan berbayar (RM 45–70), bukan percuma. Diskaun pakej terpakai untuk 5–19 unit: 5–9 unit 5% OFF dan 10–19 unit 10% OFF; 20+ unit perlu sebut harga pukal berasingan.`,
     waIntro: "Saya menggunakan Kalkulator Kos Pemasangan Aircond anda dan ingin sebut harga disahkan:",
   },
   zh: {
@@ -193,7 +193,7 @@ const STRINGS: Record<Lang, Strings> = {
     title: "冷气安装费用计算器",
     subtitle: "人工 + 材料 + 批量折扣。所有已公布价格原样使用；任何未确认项目都会明确标注为估算。",
     unitsLabel: "安装台数",
-    unitsHint: "多台安装享批量折扣（5+台：5%，10台以上：10%）",
+    unitsHint: "5–19台可能符合组合优惠；20台以上需另行批量报价。",
     typeLabel: "冷气类型",
     hpLabel: "匹数（HP）",
     runTitle: "管道与电线长度（每台）",
@@ -222,7 +222,7 @@ const STRINGS: Record<Lang, Strings> = {
     material: "材料费",
     materialSub: "管道、电线、附加项",
     discount: "批量折扣",
-    discountSub: "4台以上",
+    discountSub: "5台以上可享优惠；20台以上需另行批量报价",
     discountNone: "—",
     grandTotal: "总价",
     perUnit: "每台",
@@ -271,12 +271,13 @@ export function InstallationCostCalculator({ lang = "en" }: { lang?: Lang }) {
     needsWaterPump,
   });
 
-  const discountLabel =
-    lang === "en"
+  const discountLabel = units >= 20
+    ? lang === "en" ? "Bulk quote required — no bundle discount applied" : lang === "ms" ? "Perlu sebut harga pukal — tiada diskaun pakej dikenakan" : "需另行批量报价 — 不叠加优惠"
+    : lang === "en"
       ? result.discount.label
       : lang === "ms"
-        ? `${result.discount.pct}% OFF — Diskaun Tempahan Segera (${result.discount.range === "5+ units" ? "5+ unit" : "10+ unit"})`
-        : `${result.discount.pct}% 折扣 — 即时预约优惠（${result.discount.range === "5+ units" ? "5+台" : "10台以上"}）`;
+        ? `${result.discount.pct}% OFF — Diskaun Tempahan Segera (${result.discount.range === "5–9 units" ? "5–9 unit" : "10–19 unit"})`
+        : `${result.discount.pct}% 折扣 — 即时预约优惠（${result.discount.range === "5–9 units" ? "5–9台" : "10–19台"}）`;
 
   const unitTypeLabel =
     unitType === "wall"
@@ -399,7 +400,7 @@ export function InstallationCostCalculator({ lang = "en" }: { lang?: Lang }) {
               <ResultStat label={s.labour} value={formatRM(result.labourTotal)} sub={`${formatRM(result.labourPerUnit)} ${s.labourSub}`} />
               <ResultStat label={s.material} value={formatRM(result.materialsTotal)} sub={s.materialSub} />
               <ResultStat label={s.discount} value={result.discountAmount > 0 ? `−${formatRM(result.discountAmount)}` : s.discountNone} sub={result.discountAmount > 0 ? `${result.discount.pct}% OFF` : s.discountSub} />
-              <ResultStat label={s.grandTotal} value={formatRM(result.grandTotal)} sub={units > 1 ? `${formatRM(result.perUnitTotal)} ${s.perUnit}` : s.for1Unit} />
+              <ResultStat label={s.grandTotal} value={formatRM(result.grandTotal)} sub={units >= 20 ? "Bulk quote required" : units > 1 ? `${formatRM(result.perUnitTotal)} ${s.perUnit}` : s.for1Unit} />
             </div>
 
             {/* Line-item breakdown */}
