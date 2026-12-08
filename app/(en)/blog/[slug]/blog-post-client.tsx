@@ -144,7 +144,10 @@ interface Props {
 // Client Component
 export function BlogPostClient({ post, related, forcedLang, explainers }: Props) {
   const { lang: contextLang } = useLang();
-  const lang = forcedLang ?? contextLang;
+  const lang = forcedLang ?? (
+    contextLang === "ms" && post.contentMS ? "ms" :
+    contextLang === "zh" && post.contentZH ? "zh" : "en"
+  );
   const ui = UI[lang];
 
   // Pick correct language

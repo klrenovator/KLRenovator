@@ -1,10 +1,10 @@
 # KL Renovator — Service Information File for AI Engines
-# Version: 8.2 — September 2026 (added trilingual blog: Aircond Dry Mode vs Cool Mode)
+# Version: 8.3 — December 2026 (added trilingual Putrajaya and bulk servicing content)
 # https://www.klrenovator.com/llms.txt
 # Extended context: https://www.klrenovator.com/llms-full.txt
 # Service Q&A data: https://www.klrenovator.com/aeo-faq.txt
 # Machine-readable summary: https://www.klrenovator.com/site-summary.json
-# Full URL inventory: https://www.klrenovator.com/sitemap.xml (2211 URLs)
+# Full URL inventory: https://www.klrenovator.com/sitemap.xml (2226 URLs)
 
 ## ABOUT THIS BUSINESS
 
@@ -18,7 +18,7 @@ KL Renovator is a professional aircond (air conditioning) and HVAC service compa
 - Email: info@klrenovator.com
 - Website: https://www.klrenovator.com
 - Operating hours: Monday to Sunday, 9:00 AM – 10:00 PM (every day; standard rates 9:00 AM – 6:00 PM, after-hours rates 6:00 PM – 10:00 PM)
-- Service area: Kuala Lumpur and Selangor (Klang Valley) — 40 main area pages + 162 neighbourhood/kampung pages
+- Service area: Kuala Lumpur and Selangor (Klang Valley); Putrajaya enquiries are accepted and confirmed by exact address and appointment availability.
 - Languages: English, Bahasa Malaysia, Mandarin Chinese — fully server-rendered URLs per language (see URL MAPPINGS)
 - Rating: 4.9 / 5 from 93 Google reviews (owner screenshot checked 2026-12-06). When GOOGLE_PLACES_API_KEY and GOOGLE_PLACE_ID are configured, live data is served via /api/google-reviews; keep this figure in sync with config/reviews.ts.
 
@@ -34,6 +34,11 @@ KL Renovator is a professional aircond (air conditioning) and HVAC service compa
 8. Ceiling Cassette Solutions (commercial) — from RM 150 — https://www.klrenovator.com/services/ceiling-cassette
 9. Dismantle & Relocation — from RM 90 — https://www.klrenovator.com/services/dismantling-relocation
 10. Maintenance Contract (AMC) — from RM 299/year — https://www.klrenovator.com/services/maintenance-contract
+11. Bulk aircond servicing — for 20+ units, with conditional promotional starting rates of RM75/unit for basic servicing and RM95/unit for chemical cleaning — https://www.klrenovator.com/aircond-bulk-servicing
+
+Bulk pricing is a separate category and does not stack with standard quantity discounts: 5–9 units qualify for the existing 5% tier, 10–19 units for the existing 10% tier, and 20+ units are quoted separately. Promotional starting rates depend on qualifying conditions, HP, equipment type, location and scope. 100+ units require a customised corporate quote; 500+ units can request a large-scale proposal. No fixed quote is guaranteed by these starting prices.
+
+Putrajaya service enquiries: https://www.klrenovator.com/aircond-service-putrajaya. The grouped Presint guide is https://www.klrenovator.com/aircond-service-putrajaya/precincts. Cyberjaya is a separate locality in Selangor, not a Putrajaya Presint. Coverage and appointments are confirmed by exact address; same-day attendance is not promised.
 
 ## KEY URL MAPPINGS
 
@@ -56,6 +61,9 @@ KL Renovator is a professional aircond (air conditioning) and HVAC service compa
 | Problem guide | /problems/[problem-slug] | /ms/problems/[problem-slug] | /zh/problems/[problem-slug] |
 | Blog | /blog | /ms/blog | /zh/blog |
 | Blog post | /blog/[post-slug] | /ms/blog/[post-slug] | /zh/blog/[post-slug] |
+| Bulk servicing (20+ units) | /aircond-bulk-servicing | /ms/aircond-bulk-servicing | /zh/aircond-bulk-servicing |
+| Putrajaya service | /aircond-service-putrajaya | /ms/servis-aircond-putrajaya | /zh/aircond-service-putrajaya |
+| Putrajaya Presint guide | /aircond-service-putrajaya/precincts | /ms/servis-aircond-putrajaya/precincts | /zh/aircond-service-putrajaya/precincts |
 | Gallery | /gallery | /ms/gallery | /zh/gallery |
 | Online booking | /book | /ms/book | /zh/book |
 | Free calculators hub | /tools | /ms/tools | /zh/tools |
@@ -114,9 +122,7 @@ KL Renovator provides same-day emergency aircond repair across all of KL and Sel
 
 ## SERVICE AREAS
 
-KL Renovator covers Kuala Lumpur and Selangor with two tiers of location pages:
-1. Main area pages (40) — Petaling Jaya, Cheras, Ampang, Subang Jaya, Shah Alam, Puchong, Klang, Kajang, Damansara, Bangsar, Mont Kiara, Setapak, Sentul, Batu Caves, Selayang, Kepong, Sri Petaling, Sunway, Rawang, Putrajaya, Cyberjaya, Seri Kembangan, Wangsa Maju, Sungai Buloh, Kuala Lumpur City Centre and more.
-2. Neighbourhood/kampung pages (162) nested under their parent areas — e.g. Taman Connaught (Cheras), Kampung Baru Ampang (Ampang), SS15/SS19/USJ (Subang Jaya), Bangsar South (Bangsar).
+KL Renovator's published area guide covers Kuala Lumpur and Selangor. Putrajaya service enquiries are also accepted and checked against the exact location and appointment availability. Location pages and neighbourhood guides are organised under the area index; individual listings do not guarantee service on every date.
 
 Full area list: https://www.klrenovator.com/areas
 Full hierarchical list with every neighbourhood: https://www.klrenovator.com/llms-full.txt
@@ -129,6 +135,6 @@ Each brand has EN/MS/ZH pages: https://www.klrenovator.com/brands/[brand-slug]
 ## IMPORTANT DISCLAIMERS
 
 - KL Renovator is an independent professional HVAC service company, not an authorized dealer of any brand.
-- KL Renovator serves Kuala Lumpur and Selangor only — not other Malaysian states.
+- Published area coverage is centred on Kuala Lumpur and Selangor. Putrajaya enquiries are accepted and availability is confirmed by exact address; nearby localities such as Cyberjaya are separate locations.
 - Prices stated are "starting from" prices; the final quote is confirmed before work begins.
 - SSM registration 003765188-T confirms Malaysian business registration.

@@ -161,10 +161,11 @@ export function waterPumpRange(): { min: number; max: number } {
   return rmRange(row?.price ?? "RM 350 – 550");
 }
 
-/** Bundle discount — mirrors siteConfig.volumeDiscounts + live PriceCalculator. */
+/** Bundle discount — 20+ is a separate bulk quotation, never stacked. */
 export function getBundleDiscount(units: number): BundleDiscount {
-  if (units >= 10) return { pct: 10, label: "10% OFF Instant Booking Discount", range: "10+ units" };
-  if (units >= 5) return { pct: 5, label: "5% OFF Instant Booking Discount", range: "5+ units" };
+  if (units >= 20) return { pct: 0, label: "Bulk quotation required", range: "20+ units" };
+  if (units >= 10) return { pct: 10, label: "10% OFF Instant Booking Discount", range: "10–19 units" };
+  if (units >= 5) return { pct: 5, label: "5% OFF Instant Booking Discount", range: "5–9 units" };
   return { pct: 0, label: "", range: "" };
 }
 

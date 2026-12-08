@@ -24,6 +24,8 @@ const FOOTER_LINKS = {
     navAbout: "About",
     navFaq: "FAQ",
     navContact: "Contact",
+    putrajaya: "Aircond Servicing Putrajaya",
+    bulk: "Aircond Bulk Servicing · 20+ Units",
   },
   ms: {
     blog: "Blog",
@@ -40,6 +42,8 @@ const FOOTER_LINKS = {
     navAbout: "Tentang Kami",
     navFaq: "Soalan Lazim",
     navContact: "Hubungi",
+    putrajaya: "Servis Aircond Putrajaya",
+    bulk: "Servis Aircond Pukal · 20+ Unit",
   },
   zh: {
     blog: "博客",
@@ -55,7 +59,9 @@ const FOOTER_LINKS = {
     navGallery: "图库",
     navAbout: "关于我们",
     navFaq: "常见问答",
-    navContact: "联系我们",
+    navContact: "布城冷气服务",
+    putrajaya: "布城冷气服务",
+    bulk: "冷气批量服务 · 20 台以上",
   },
 };
 
@@ -76,6 +82,7 @@ export const Footer = () => {
         "/commercial-aircond-installation": "/ms/pemasangan-aircond-komersial",
         "/commercial-aircond-service": "/ms/servis-aircond-komersial",
         "/indoor-air-quality-aircond": "/ms/kualiti-udara-dalaman-aircond",
+        "/aircond-service-putrajaya": "/ms/servis-aircond-putrajaya",
       };
       return malaySlugs[path] ?? `/ms${path}`;
     }
@@ -146,6 +153,8 @@ export const Footer = () => {
               <li><NextLink href={localizedPath("/pricing")} className="text-xs font-black text-sky-600 hover:text-sky-700 transition-colors">{lang === "ms" ? "Semua Harga →" : lang === "zh" ? "全部价格 →" : "All Pricing Guides →"}</NextLink></li>
               <li><NextLink href={localizedPath("/troubleshooting")} className="text-xs text-slate-600 hover:text-sky-600 transition-colors font-medium">{lang === "ms" ? "Penyelesaian Masalah" : lang === "zh" ? "故障排查" : "Troubleshooting"}</NextLink></li>
               <li><NextLink href={localizedPath("/maintenance")} className="text-xs text-slate-600 hover:text-sky-600 transition-colors font-medium">{lang === "ms" ? "Penyelenggaraan" : lang === "zh" ? "保养与维修" : "Maintenance"}</NextLink></li>
+              <li><NextLink href={localizedPath("/aircond-service-putrajaya")} className="text-xs text-slate-600 hover:text-sky-600 transition-colors font-medium">{fl.putrajaya}</NextLink></li>
+              <li><NextLink href={localizedPath("/aircond-bulk-servicing")} className="text-xs text-slate-600 hover:text-sky-600 transition-colors font-medium">{fl.bulk}</NextLink></li>
             </ul>
           </div>
 

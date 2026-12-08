@@ -277,6 +277,14 @@ export default async function AreaPage({
                 <p className="mt-4 text-lg text-slate-600 max-w-xl leading-relaxed">
                   {area.description}
                 </p>
+                {slug === "putrajaya" && (
+                  <nav aria-label="Putrajaya service resources" className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm font-bold">
+                    <NextLink href="/aircond-service-putrajaya" className="text-sky-800 underline">Putrajaya service and booking details</NextLink>
+                    <NextLink href="/aircond-service-putrajaya/precincts" className="text-sky-800 underline">Presint 1–20 guide</NextLink>
+                    <NextLink href="/aircond-bulk-servicing" className="text-sky-800 underline">Bulk servicing 20+ units</NextLink>
+                    <NextLink href="/blog/aircond-servicing-putrajaya" className="text-sky-800 underline">Putrajaya maintenance guide</NextLink>
+                  </nav>
+                )}
 
                 {/* Landmarks — linked to dedicated kampung pages, or to another
                     top-level area page, where a real match exists */}
