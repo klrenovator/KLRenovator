@@ -7,7 +7,7 @@ import { reviewCountLabel } from "@/config/reviews";
 export const metadata: Metadata = {
   title: clampMetaTitle("Tentang KL Renovator | Pakar Aircond Dipercayai KL & Selangor"),
   description:
-    padMetaDescription(`KL Renovator (Multicore Dynamics Resources) — pakar aircond dipercayai di KL & Selangor. 12+ tahun pengalaman, 5,000+ pelanggan gembira, ${reviewCountLabel} ulasan.`),
+    padMetaDescription(`KL Renovator (KL Renovator & Home Services) — pakar aircond dipercayai di KL & Selangor. 12+ tahun pengalaman, 5,000+ pelanggan gembira, ${reviewCountLabel} ulasan.`),
   alternates: {
     canonical: "https://www.klrenovator.com/ms/about",
     languages: {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: clampMetaTitle("Tentang KL Renovator | Pakar Aircond Dipercayai KL & Selangor"),
     description:
-      `KL Renovator (Multicore Dynamics Resources) — 12+ tahun kepakaran HVAC, 5,000+ pelanggan gembira, ${reviewCountLabel} ulasan 5 bintang. Servis aircond profesional merentasi Kuala Lumpur & Selangor.`,
+      `KL Renovator (KL Renovator & Home Services) — 12+ tahun kepakaran HVAC, 5,000+ pelanggan gembira, ${reviewCountLabel} ulasan 5 bintang. Servis aircond profesional merentasi Kuala Lumpur & Selangor.`,
     url: "https://www.klrenovator.com/ms/about",
     type: "website",
     locale: "ms_MY",

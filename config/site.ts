@@ -17,10 +17,9 @@ import { googlePlace } from "./reviews";
 
 export const siteConfig = {
   name: "KL Renovator",
-  parentCompany: "Multicore Dynamics Resources",
-  legalName: "Multicore Dynamics Resources",
-  ssm: "003765188-T",
-  ssmFull: "202503227236 (003765188-T)",
+  legalName: "KL Renovator & Home Services",
+  ssm: "202603257989",
+  ssmFull: "202603257989 (CA0428344-H)",
   tagline: "Aircond Installation, Servicing & Repair KL & Selangor",
   description:
     "KL Renovator provides expert aircond installation (from RM199), professional servicing, chemical wash, overhaul, gas top-up (from RM 2.50/PSI) and repairs in Kuala Lumpur & Selangor. Serving Batu Caves, Ampang, Cheras, Petaling Jaya, Subang Jaya, Puchong, Shah Alam, Damansara, Klang, Kajang, Bangsar, Mont Kiara, Setapak, Wangsa Maju, Kepong, Sri Petaling, Bukit Jalil, Kota Damansara, Ara Damansara, Sunway, USJ, Port Klang, Bukit Tinggi, Setia Alam, Meru, Rawang, Kundang, Semenyih, Balakong, Seri Kembangan, Pandan Indah, Putrajaya, Cyberjaya & Dengkil. Same-day installation and servicing for Daikin, Panasonic, Mitsubishi, York, LG, Midea, Samsung & 13 more brands. Transparent pricing confirmed before work begins.",

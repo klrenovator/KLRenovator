@@ -71,7 +71,7 @@ const contactPageSchema = {
     "@type": "HVACBusiness",
     "@id": "https://www.klrenovator.com/#business",
     name: "KL Renovator",
-    legalName: "Multicore Dynamics Resources",
+    legalName: "KL Renovator & Home Services",
     telephone: siteConfig.phone,
     email: siteConfig.email,
     url: "https://www.klrenovator.com",

@@ -14,7 +14,7 @@ const LAST_UPDATED = "22 Ogos 2026";
 export const metadata: Metadata = {
   title: "Terma Perkhidmatan | KL Renovator",
   description:
-    padMetaDescription("Terma perkhidmatan KL Renovator (Multicore Dynamics Resources): sebut harga, bayaran, waranti kerja 1 bulan, pembatalan dan akses tapak untuk servis aircond di KL & Selangor."),
+    padMetaDescription("Terma perkhidmatan KL Renovator (KL Renovator & Home Services): sebut harga, bayaran, waranti kerja 1 bulan, pembatalan dan akses tapak untuk servis aircond di KL & Selangor."),
   openGraph: {
     type: "website",
     locale: "ms_MY",

@@ -24,7 +24,7 @@ const LAST_UPDATED = "22 August 2026";
 export const metadata: Metadata = {
   title: "Terms of Service | KL Renovator",
   description:
-    padMetaDescription("Terms of service for KL Renovator (Multicore Dynamics Resources): quotations, pricing, payment, 1-month workmanship warranty, cancellations and site access for aircond services in KL & Selangor."),
+    padMetaDescription("Terms of service for KL Renovator (KL Renovator & Home Services): quotations, pricing, payment, 1-month workmanship warranty, cancellations and site access for aircond services in KL & Selangor."),
   openGraph: {
     type: "website",
     locale: "en_MY",

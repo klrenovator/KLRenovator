@@ -94,7 +94,7 @@ export default async function KampungPage({
     "@type": "HVACBusiness",
     "@id": "https://www.klrenovator.com/#business",
     name: siteConfig.name,
-    legalName: siteConfig.parentCompany,
+    legalName: siteConfig.legalName,
     url: enUrl,
     telephone: siteConfig.phone,
     description: k.description,

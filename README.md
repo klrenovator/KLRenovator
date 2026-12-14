@@ -1,6 +1,6 @@
 # KL Renovator — klrenovator.com
 
-Professional aircond / HVAC servicing website for **KL Renovator** (legal entity: Multicore Dynamics Resources), serving Kuala Lumpur and Selangor, Malaysia.
+Professional aircond / HVAC servicing website for **KL Renovator** (legal entity: KL Renovator & Home Services), serving Kuala Lumpur and Selangor, Malaysia.
 
 ## Tech Stack
 
