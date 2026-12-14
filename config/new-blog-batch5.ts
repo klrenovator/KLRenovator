@@ -246,7 +246,7 @@ export const newBlogBatch5: BlogPost[] = [
 
       <h2>Local replacement coverage in KL &amp; Selangor</h2>
       <p>KL Renovator handles old-unit take-away and replacement across Kuala Lumpur and Selangor, including Petaling Jaya, Shah Alam, Subang Jaya, Puchong, Klang, Ampang, Cheras, Kajang, Mont Kiara, Bangsar, Setapak, Kepong, Batu Caves, Selayang, Rawang, Putrajaya and Cyberjaya. See <a href="/areas/kuala-lumpur">Kuala Lumpur coverage</a> or <a href="/areas/petaling-jaya">Petaling Jaya coverage</a>.</p>
-      <p>Hours are Monday to Sunday, 9:00 AM–6:00 PM. Same-day slots depend on routing. KL Renovator operates under Multicore Dynamics Resources (SSM 003765188-T) and covers eligible workmanship with a 1-month written warranty.</p>
+      <p>Hours are Monday to Sunday, 9:00 AM–6:00 PM. Same-day slots depend on routing. KL Renovator is registered as KL Renovator & Home Services (SSM 202603257989 (CA0428344-H)) and covers eligible workmanship with a 1-month written warranty.</p>
 
       <h2>Frequently asked questions</h2>
       <h3>How do I dispose of an old aircond in Malaysia?</h3>
@@ -340,7 +340,7 @@ export const newBlogBatch5: BlogPost[] = [
 
       <h2>Liputan penggantian tempatan di KL &amp; Selangor</h2>
       <p>KL Renovator mengurus bawa pergi unit lama dan penggantian di seluruh Kuala Lumpur dan Selangor, termasuk Petaling Jaya, Shah Alam, Subang Jaya, Puchong, Klang, Ampang, Cheras, Kajang, Mont Kiara, Bangsar, Setapak, Kepong, Batu Caves, Selayang, Rawang, Putrajaya dan Cyberjaya. Lihat <a href="/ms/areas/kuala-lumpur">liputan Kuala Lumpur</a> atau <a href="/ms/areas/petaling-jaya">liputan Petaling Jaya</a>.</p>
-      <p>Waktu operasi Isnin hingga Ahad, 9:00 pagi–6:00 petang. Slot hari sama bergantung pada laluan. KL Renovator beroperasi di bawah Multicore Dynamics Resources (SSM 003765188-T) dan melindungi kerja yang layak dengan waranti bertulis 1 bulan.</p>
+      <p>Waktu operasi Isnin hingga Ahad, 9:00 pagi–6:00 petang. Slot hari sama bergantung pada laluan. KL Renovator berdaftar sebagai KL Renovator & Home Services (SSM 202603257989 (CA0428344-H)) dan melindungi kerja yang layak dengan waranti bertulis 1 bulan.</p>
 
       <h2>Soalan lazim</h2>
       <h3>Bagaimana nak buang aircond lama di Malaysia?</h3>
@@ -434,7 +434,7 @@ export const newBlogBatch5: BlogPost[] = [
 
       <h2>吉隆坡与雪兰莪本地换机范围</h2>
       <p>KL Renovator 在吉隆坡与雪兰莪处理旧机带走与更换，包括八打灵再也、莎阿南、梳邦再也、蒲种、巴生、安邦、蕉赖、加影、Mont Kiara、Bangsar、Setapak、Kepong、黑风洞、士拉央、万挠、布城和 Cyberjaya。查看<a href="/zh/areas/kuala-lumpur">吉隆坡服务范围</a>或<a href="/zh/areas/petaling-jaya">八打灵再也服务范围</a>。</p>
-      <p>营业时间为星期一至星期日，早上 9 点至傍晚 6 点。当天时段视技师路线而定。KL Renovator 以 Multicore Dynamics Resources（SSM 003765188-T）名义运营，符合条件的工艺享 1 个月书面保修。</p>
+      <p>营业时间为星期一至星期日，早上 9 点至傍晚 6 点。当天时段视技师路线而定。KL Renovator 注册名称为 KL Renovator & Home Services（SSM 202603257989 (CA0428344-H)）名义运营，符合条件的工艺享 1 个月书面保修。</p>
 
       <h2>常见问题</h2>
       <h3>在马来西亚如何处理旧冷气？</h3>

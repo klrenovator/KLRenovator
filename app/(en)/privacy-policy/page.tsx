@@ -22,7 +22,7 @@ const LAST_UPDATED = "06 August 2026";
 export const metadata: Metadata = {
   title: "Privacy Policy | KL Renovator",
   description:
-    padMetaDescription("How KL Renovator (Multicore Dynamics Resources) collects, uses, stores and protects your personal data under Malaysia's PDPA 2010."),
+    padMetaDescription("How KL Renovator (KL Renovator & Home Services) collects, uses, stores and protects your personal data under Malaysia's PDPA 2010."),
   openGraph: {
     type: "website",
     locale: "en_MY",

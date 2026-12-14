@@ -12,7 +12,7 @@ const LAST_UPDATED = "06 Ogos 2026";
 export const metadata: Metadata = {
   title: "Dasar Privasi | KL Renovator",
   description:
-    padMetaDescription("Bagaimana KL Renovator (Multicore Dynamics Resources) mengumpul, menggunakan, menyimpan dan melindungi data peribadi anda di bawah Akta Perlindungan Data Peribadi (APDP) 2010 Malaysia."),
+    padMetaDescription("Bagaimana KL Renovator (KL Renovator & Home Services) mengumpul, menggunakan, menyimpan dan melindungi data peribadi anda di bawah Akta Perlindungan Data Peribadi (APDP) 2010 Malaysia."),
   openGraph: {
     type: "website",
     locale: "ms_MY",

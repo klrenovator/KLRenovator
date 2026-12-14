@@ -209,7 +209,7 @@ export const newBlogBatch7: BlogPost[] = [
       <p>Compare scopes in <a href="/blog/chemical-wash-vs-chemical-overhaul">wash vs overhaul</a>. AMC Basic from RM 299/year puts the wash on the calendar so prevention is not a January resolution.</p>
 
       <h2>Local humid-climate coverage</h2>
-      <p>KL Renovator handles musty-unit prevention visits across Kuala Lumpur and Selangor, including Petaling Jaya, Shah Alam, Subang Jaya, Puchong, Klang, Ampang, Cheras, Kajang, Mont Kiara and Bangsar. Hours Monday–Sunday 9:00 AM–6:00 PM. Multicore Dynamics Resources (SSM 003765188-T), 1-month workmanship warranty on eligible work.</p>
+      <p>KL Renovator handles musty-unit prevention visits across Kuala Lumpur and Selangor, including Petaling Jaya, Shah Alam, Subang Jaya, Puchong, Klang, Ampang, Cheras, Kajang, Mont Kiara and Bangsar. Hours Monday–Sunday 9:00 AM–6:00 PM. KL Renovator & Home Services (SSM 202603257989 (CA0428344-H)), 1-month workmanship warranty on eligible work.</p>
 
       <h2>Frequently asked questions</h2>
       <h3>Why does aircond grow mould so fast in Malaysia?</h3>
@@ -270,7 +270,7 @@ export const newBlogBatch7: BlogPost[] = [
       <p>Banding skop dalam <a href="/ms/blog/chemical-wash-vs-chemical-overhaul">cuci vs overhaul</a>. AMC Basic dari RM 299/tahun meletakkan cuci pada kalendar.</p>
 
       <h2>Liputan iklim lembap tempatan</h2>
-      <p>KL Renovator mengurus lawatan pencegahan unit hapak di seluruh Kuala Lumpur dan Selangor, termasuk Petaling Jaya, Shah Alam, Subang Jaya, Puchong, Klang, Ampang, Cheras, Kajang, Mont Kiara dan Bangsar. Waktu Isnin–Ahad 9:00 pagi–6:00 petang. Multicore Dynamics Resources (SSM 003765188-T), waranti kerja 1 bulan pada kerja yang layak.</p>
+      <p>KL Renovator mengurus lawatan pencegahan unit hapak di seluruh Kuala Lumpur dan Selangor, termasuk Petaling Jaya, Shah Alam, Subang Jaya, Puchong, Klang, Ampang, Cheras, Kajang, Mont Kiara dan Bangsar. Waktu Isnin–Ahad 9:00 pagi–6:00 petang. KL Renovator & Home Services (SSM 202603257989 (CA0428344-H)), waranti kerja 1 bulan pada kerja yang layak.</p>
 
       <h2>Soalan lazim</h2>
       <h3>Kenapa kulat aircond cepat tumbuh di Malaysia?</h3>
@@ -331,7 +331,7 @@ export const newBlogBatch7: BlogPost[] = [
       <p>范围对比见<a href="/zh/blog/chemical-wash-vs-chemical-overhaul">清洗 vs 大修</a>。AMC Basic 每年 RM 299 起把清洗排进日历。</p>
 
       <h2>本地高湿服务范围</h2>
-      <p>KL Renovator 在吉隆坡与雪兰莪处理防霉上门，包括八打灵再也、莎阿南、梳邦再也、蒲种、巴生、安邦、蕉赖、加影、Mont Kiara 和 Bangsar。星期一至星期日上午 9 点至傍晚 6 点。Multicore Dynamics Resources（SSM 003765188-T），符合条件的工艺享 1 个月保修。</p>
+      <p>KL Renovator 在吉隆坡与雪兰莪处理防霉上门，包括八打灵再也、莎阿南、梳邦再也、蒲种、巴生、安邦、蕉赖、加影、Mont Kiara 和 Bangsar。星期一至星期日上午 9 点至傍晚 6 点。KL Renovator & Home Services（SSM 202603257989 (CA0428344-H)），符合条件的工艺享 1 个月保修。</p>
 
       <h2>常见问题</h2>
       <h3>为什么马来西亚冷气那么容易发霉？</h3>

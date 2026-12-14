@@ -35,7 +35,6 @@ const out = {
   whatsappLink: c.whatsappLink,
   email: c.email,
   address: c.address,
-  parentCompany: c.parentCompany,
   hours: c.hours,
   reviewCount: c.reviewCount,
   reviewRating: c.reviewRating,

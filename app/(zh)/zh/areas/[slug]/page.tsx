@@ -106,7 +106,7 @@ export default async function AreaPageZH({
     "@type": "HVACBusiness",
     "@id": "https://www.klrenovator.com/#business",
     name: siteConfig.name,
-    legalName: siteConfig.parentCompany,
+    legalName: siteConfig.legalName,
     url: zhUrl,
     telephone: siteConfig.phone,
     email: siteConfig.email,

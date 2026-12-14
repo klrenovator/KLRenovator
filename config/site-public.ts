@@ -27,9 +27,9 @@
 // broke `<select>` state typing in the contact form.
 export const sitePublic = {
   "name": "KL Renovator",
-  "legalName": "Multicore Dynamics Resources",
-  "ssm": "003765188-T",
-  "ssmFull": "202503227236 (003765188-T)",
+  "legalName": "KL Renovator & Home Services",
+  "ssm": "202603257989",
+  "ssmFull": "202603257989 (CA0428344-H)",
   "tagline": "Aircond Installation, Servicing & Repair KL & Selangor",
   "phone": "+60182983573",
   "phoneDisplay": "+60 18-298 3573",
@@ -37,7 +37,6 @@ export const sitePublic = {
   "whatsappLink": "https://wa.me/60182983573?text=Hi%20KL%20Renovator,%20I%20want%20to%20book%20an%20aircond%20service%20for%20my%20home/office.",
   "email": "info@klrenovator.com",
   "address": "Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-  "parentCompany": "Multicore Dynamics Resources",
   "hours": "Mon–Sun · 9:00 AM – 10:00 PM (Everyday Open)",
   "reviewCount": 93,
   "reviewRating": 4.9,

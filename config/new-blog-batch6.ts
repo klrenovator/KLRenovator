@@ -232,7 +232,7 @@ export const newBlogBatch6: BlogPost[] = [
       </ul>
 
       <h2>Local service for both brands in KL &amp; Selangor</h2>
-      <p>We wash, top up and repair both brands across Kuala Lumpur and Selangor — Petaling Jaya, Subang Jaya, Shah Alam, Puchong, Klang, Ampang, Cheras, Kajang, Mont Kiara, Bangsar, Kepong, Batu Caves and Selayang. Hours are Monday–Sunday, 9:00 AM–6:00 PM. KL Renovator operates under Multicore Dynamics Resources (SSM 003765188-T) with a 1-month workmanship warranty on eligible work.</p>
+      <p>We wash, top up and repair both brands across Kuala Lumpur and Selangor — Petaling Jaya, Subang Jaya, Shah Alam, Puchong, Klang, Ampang, Cheras, Kajang, Mont Kiara, Bangsar, Kepong, Batu Caves and Selayang. Hours are Monday–Sunday, 9:00 AM–6:00 PM. KL Renovator is registered as KL Renovator & Home Services (SSM 202603257989 (CA0428344-H)) with a 1-month workmanship warranty on eligible work.</p>
 
       <h2>Frequently asked questions</h2>
       <h3>Is Mitsubishi better than Daikin in Malaysia?</h3>
@@ -321,7 +321,7 @@ export const newBlogBatch6: BlogPost[] = [
       </ul>
 
       <h2>Servis tempatan kedua-dua jenama di KL &amp; Selangor</h2>
-      <p>Kami cuci, top up dan baiki kedua-dua jenama di seluruh Kuala Lumpur dan Selangor — Petaling Jaya, Subang Jaya, Shah Alam, Puchong, Klang, Ampang, Cheras, Kajang, Mont Kiara, Bangsar, Kepong, Batu Caves dan Selayang. Waktu Isnin–Ahad, 9:00 pagi–6:00 petang. KL Renovator beroperasi di bawah Multicore Dynamics Resources (SSM 003765188-T) dengan waranti kerja 1 bulan pada kerja yang layak.</p>
+      <p>Kami cuci, top up dan baiki kedua-dua jenama di seluruh Kuala Lumpur dan Selangor — Petaling Jaya, Subang Jaya, Shah Alam, Puchong, Klang, Ampang, Cheras, Kajang, Mont Kiara, Bangsar, Kepong, Batu Caves dan Selayang. Waktu Isnin–Ahad, 9:00 pagi–6:00 petang. KL Renovator berdaftar sebagai KL Renovator & Home Services (SSM 202603257989 (CA0428344-H)) dengan waranti kerja 1 bulan pada kerja yang layak.</p>
 
       <h2>Soalan lazim</h2>
       <h3>Adakah Mitsubishi lebih baik daripada Daikin di Malaysia?</h3>
@@ -410,7 +410,7 @@ export const newBlogBatch6: BlogPost[] = [
       </ul>
 
       <h2>吉隆坡与雪兰莪两品牌本地服务</h2>
-      <p>我们在吉隆坡与雪兰莪为两品牌做清洗、加气和维修——八打灵再也、梳邦再也、莎阿南、蒲种、巴生、安邦、蕉赖、加影、Mont Kiara、Bangsar、Kepong、黑风洞和士拉央。营业时间星期一至星期日上午 9 点至傍晚 6 点。KL Renovator 以 Multicore Dynamics Resources（SSM 003765188-T）运营，符合条件的工艺享 1 个月保修。</p>
+      <p>我们在吉隆坡与雪兰莪为两品牌做清洗、加气和维修——八打灵再也、梳邦再也、莎阿南、蒲种、巴生、安邦、蕉赖、加影、Mont Kiara、Bangsar、Kepong、黑风洞和士拉央。营业时间星期一至星期日上午 9 点至傍晚 6 点。KL Renovator 注册名称为 KL Renovator & Home Services（SSM 202603257989 (CA0428344-H)）运营，符合条件的工艺享 1 个月保修。</p>
 
       <h2>常见问题</h2>
       <h3>在马来西亚三菱比大金更好吗？</h3>

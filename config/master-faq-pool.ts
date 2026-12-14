@@ -171,7 +171,7 @@ const EN_FAQS: MasterFaqItem[] = [
 
   // ─── WARRANTY & TRUST (8 questions) ────────────────────────────────────────
   { category: "warranty", q: "Is there a warranty on your work?", a: "Yes. All workmanship carries a 1-month warranty. Replaced parts carry a 3-month warranty. If any related issue arises within the warranty period, we return and inspect at no charge.", source: "/services/repair" },
-  { category: "warranty", q: "Is KL Renovator a registered business?", a: "Yes. KL Renovator operates under Multicore Dynamics Resources, registered with SSM (registration: 003765188-T). We are a legitimate, registered business — not an unregistered freelancer.", source: "/about" },
+  { category: "warranty", q: "Is KL Renovator a registered business?", a: "Yes. The registered business name is KL Renovator & Home Services (SSM registration no. 202603257989; certificate/reference CA0428344-H). We are a legitimate, registered business — not an unregistered freelancer.", source: "/about" },
   { category: "warranty", q: "Will your installation void my aircond manufacturer warranty?", a: "No. Our installation follows all manufacturer guidelines — correct copper pipe sizing, vacuum evacuation, proper electrical connections, and correct refrigerant handling. Your manufacturer warranty remains fully intact after our installation.", source: "/aircond-installation-kl" },
   { category: "warranty", q: "What happens if there is a problem after service?", a: "If any issue related to our work arises within the warranty period, WhatsApp us with your job card details and we will schedule a free return visit. We stand behind our work — customer satisfaction is our priority.", source: "/services/repair" },
   { category: "warranty", q: "Do you have customer reviews I can read?", a: `Yes, we have ${reviewCountLabel} verified customer reviews on Google and our review page. Reviews cover installation, servicing, chemical wash, and repair jobs across KL and Selangor. We also share before-and-after photos on our gallery page.`, source: "/review" },
@@ -293,7 +293,7 @@ const MS_FAQS: MasterFaqItem[] = [
 
   // ─── WARANTI (8 soalan) ────────────────────────────────────────────────────
   { category: "warranty", q: "Adakah waranti untuk kerja anda?", a: "Ya. Semua kerja buruh dilindungi waranti 1 bulan. Komponen diganti dilindungi waranti 3 bulan.", source: "/services/repair" },
-  { category: "warranty", q: "Adakah KL Renovator perniagaan berdaftar?", a: "Ya. KL Renovator beroperasi di bawah Multicore Dynamics Resources, berdaftar SSM (003765188-T).", source: "/about" },
+  { category: "warranty", q: "Adakah KL Renovator perniagaan berdaftar?", a: "Ya. Nama perniagaan berdaftar ialah KL Renovator & Home Services (No. pendaftaran SSM 202603257989; rujukan sijil CA0428344-H).", source: "/about" },
   { category: "warranty", q: "Adakah pemasangan membatalkan waranti pengeluar?", a: "Tidak. Pemasangan kami mengikut semua garis panduan pengeluar. Waranti pengeluar anda kekal terpelihara.", source: "/aircond-installation-kl" },
   { category: "warranty", q: "Apa berlaku jika ada masalah selepas servis?", a: "Jika masalah berkaitan timbul dalam tempoh waranti, WhatsApp kami dengan butiran kad kerja dan kami jadualkan lawatan semula percuma.", source: "/services/repair" },
   { category: "warranty", q: "Adakah ulasan pelanggan yang boleh dibaca?", a: `Ya, kami mempunyai ${reviewCountLabel} ulasan pelanggan yang disahkan di Google dan halaman ulasan kami.`, source: "/review" },
@@ -415,7 +415,7 @@ const ZH_FAQS: MasterFaqItem[] = [
 
   // ─── 保修 (8 questions) ───────────────────────────────────────────────────
   { category: "warranty", q: "服务有保修吗？", a: "有。所有工艺 1 个月保修。更换零件 3 个月保修。保修期内相关问题免费返修。", source: "/services/repair" },
-  { category: "warranty", q: "KL Renovator 是注册公司吗？", a: "是的。KL Renovator 隶属 Multicore Dynamics Resources，SSM 注册（003765188-T）。", source: "/about" },
+  { category: "warranty", q: "KL Renovator 是注册公司吗？", a: "是的，注册商号为 KL Renovator & Home Services（SSM 注册号 202603257989；证书/参考编号 CA0428344-H）。", source: "/about" },
   { category: "warranty", q: "安装会影响原厂保修吗？", a: "不会。我们严格遵循品牌安装规范，原厂保修完全保留。", source: "/aircond-installation-kl" },
   { category: "warranty", q: "服务后出问题怎么办？", a: "保修期内相关问题，WhatsApp 附上工单详情，我们安排免费返修。", source: "/services/repair" },
   { category: "warranty", q: "有客户评价吗？", a: `有，Google 和我们的评价页面有 ${reviewCountLabel} 条真实客户评价。`, source: "/review" },

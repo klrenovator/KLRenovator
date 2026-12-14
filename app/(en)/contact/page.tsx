@@ -111,7 +111,7 @@ export default function ContactPage() {
       "@type": "HVACBusiness",
       "@id": "https://www.klrenovator.com/#business",
       name: "KL Renovator",
-      legalName: "Multicore Dynamics Resources",
+      legalName: "KL Renovator & Home Services",
       telephone: siteConfig.phone,
       email: siteConfig.email,
       url: "https://www.klrenovator.com",
@@ -321,7 +321,7 @@ export default function ContactPage() {
                       <FiCheck className="h-3.5 w-3.5 text-sky-500" />
                       <p className="text-[11px] text-slate-500 font-black uppercase tracking-wider">Registered Business</p>
                     </div>
-                    <p className="text-sm font-black text-slate-950">{siteConfig.parentCompany}</p>
+                    <p className="text-sm font-black text-slate-950">{siteConfig.legalName}</p>
                     <p className="text-xs text-slate-600 mt-0.5">SSM {siteConfig.ssmFull}</p>
                   </div>
                   <div className="bg-white p-5">

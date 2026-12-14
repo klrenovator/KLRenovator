@@ -119,7 +119,7 @@ export default async function AreaPageMS({
     "@type": "HVACBusiness",
     "@id": "https://www.klrenovator.com/#business",
     name: siteConfig.name,
-    legalName: siteConfig.parentCompany,
+    legalName: siteConfig.legalName,
     url: msUrl,
     telephone: siteConfig.phone,
     email: siteConfig.email,

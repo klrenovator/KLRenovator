@@ -86,7 +86,7 @@ export function InstallationTrustSignals({
     { 
       icon: <FaHandshake className="h-5 w-5" />, 
       label: "SSM Registered Business", 
-      description: "Multicore Dynamics Resources (003765188-T). Licensed, insured, professional HVAC contractors.",
+      description: "KL Renovator & Home Services (202603257989 (CA0428344-H)). Licensed, insured, professional HVAC contractors.",
       color: "blue"
     },
   ];

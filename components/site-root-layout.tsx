@@ -135,8 +135,8 @@ export default function SiteRootLayout({
               "@type": "HVACBusiness",
               "@id": "https://www.klrenovator.com/#business",
               name: "KL Renovator",
-              legalName: "Multicore Dynamics Resources",
-              taxID: "003765188-T",
+              legalName: "KL Renovator & Home Services",
+              taxID: "202603257989 (CA0428344-H)",
               alternateName: [
                 "KL Renovator Aircond Services",
                 "KL Renovator HVAC",
@@ -241,8 +241,8 @@ export default function SiteRootLayout({
               "@type": "Organization",
               "@id": "https://www.klrenovator.com/#organization",
               name: "KL Renovator",
-              legalName: "Multicore Dynamics Resources",
-              taxID: "003765188-T",
+              legalName: "KL Renovator & Home Services",
+              taxID: "202603257989 (CA0428344-H)",
               url: "https://www.klrenovator.com/",
               logo: "https://www.klrenovator.com/logo/image.png",
               contactPoint: {

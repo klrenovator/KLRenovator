@@ -14,7 +14,7 @@ const LAST_UPDATED = "2026年8月22日";
 export const metadata: Metadata = {
   title: "服务条款 | KL Renovator",
   description:
-    padMetaDescription("KL Renovator（Multicore Dynamics Resources）服务条款：报价与价格、付款方式、1个月工艺保修、取消与改期及现场进场规定，适用于吉隆坡及雪兰莪冷气服务。"),
+    padMetaDescription("KL Renovator（KL Renovator & Home Services）服务条款：报价与价格、付款方式、1个月工艺保修、取消与改期及现场进场规定，适用于吉隆坡及雪兰莪冷气服务。"),
   openGraph: {
     type: "website",
     locale: "zh_MY",
